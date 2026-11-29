@@ -726,6 +726,7 @@
 "57746",
 "57747",
 "57749",
+"57751",
 "57754",
 "57755",
 "57756",
@@ -755,19 +756,28 @@
 "57786",
 "57787",
 "57788",
+"57789",
 "57790",
 "57791",
+"57792",
 "57793",
 "57794",
 "57795",
 "57798",
 "57799",
+"57800",
 "57802",
+"57803",
 "57808",
 "57809",
+"57831",
 "57836",
 "57837",
-"57849"
+"57840",
+"57849",
+"57850",
+"57851",
+"57852"
 ],
 "찾은것": [
 {
@@ -2499,6 +2509,39 @@
 "낱말": "미래대응기금",
 "횟수": 1,
 "보냄": false
+},
+{
+"갈래": "위원회",
+"날짜": "2026-11-26",
+"제목": "제22대 제439회 제9차 예산결산특별위원회 예산안등조정소위원회 (2026년 11월 26일)",
+"pdf": "https://record.assembly.go.kr/assembly/viewer/minutes/download/pdf.do?id=57852",
+"보기": "https://record.assembly.go.kr/assembly/viewer/minutes/xml.do?id=57852&type=summary",
+"번호": "57852",
+"낱말": "미래대응기금",
+"횟수": 133,
+"보냄": false
+},
+{
+"갈래": "위원회",
+"날짜": "2026-11-18",
+"제목": "제22대 제439회 제3차 재정경제기획위원회 예산결산기금심사소위원회 (2026년 11월 18일)",
+"pdf": "https://record.assembly.go.kr/assembly/viewer/minutes/download/pdf.do?id=57792",
+"보기": "https://record.assembly.go.kr/assembly/viewer/minutes/xml.do?id=57792&type=summary",
+"번호": "57792",
+"낱말": "미래대응기금",
+"횟수": 70,
+"보냄": false
+},
+{
+"갈래": "위원회",
+"날짜": "2026-11-17",
+"제목": "제22대 제439회 제1차 외교통일위원회 예산·결산·기금심사소위원회 (2026년 11월 17일)",
+"pdf": "https://record.assembly.go.kr/assembly/viewer/minutes/download/pdf.do?id=57789",
+"보기": "https://record.assembly.go.kr/assembly/viewer/minutes/xml.do?id=57789&type=summary",
+"번호": "57789",
+"낱말": "미래대응기금",
+"횟수": 1,
+"보냄": false
 }
 ],
 "의안": {
@@ -2551,5 +2594,5 @@
 "https://www.nanet.go.kr/lowcontent/assamblybodo/selectAssamblyBodoDetail.do?searchSeq=201165&searchNoSeq=20261125201165"
 ],
 "본문": "html",
-"마지막성공": "2026-11-28"
+"마지막성공": "2026-11-29"
 }
