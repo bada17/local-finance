@@ -579,6 +579,7 @@
 "57410",
 "57412",
 "57413",
+"57414",
 "57419",
 "57420",
 "57422",
@@ -592,6 +593,7 @@
 "57437",
 "57438",
 "57439",
+"57440",
 "57444",
 "57445",
 "57446",
@@ -624,6 +626,7 @@
 "57530",
 "57534",
 "57536",
+"57538",
 "57539",
 "57541",
 "57542",
@@ -637,6 +640,7 @@
 "57550",
 "57551",
 "57552",
+"57553",
 "57555",
 "57557",
 "57558",
@@ -2620,6 +2624,28 @@
 "낱말": "미래대응기금",
 "횟수": 8,
 "보냄": true
+},
+{
+"갈래": "국정감사",
+"날짜": "2026-10-14",
+"제목": "제22대 제439회 개회식 보건복지위원회 (국정감사 회의록)",
+"pdf": "https://record.assembly.go.kr/assembly/viewer/minutes/download/pdf.do?id=57414",
+"보기": "https://record.assembly.go.kr/assembly/viewer/minutes/xml.do?id=57414&type=summary",
+"번호": "57414",
+"낱말": "미래대응기금",
+"횟수": 3,
+"보냄": true
+},
+{
+"갈래": "국정감사",
+"날짜": "2026-10-12",
+"제목": "제22대 제439회 개회식 정무위원회 (국정감사 회의록)",
+"pdf": "https://record.assembly.go.kr/assembly/viewer/minutes/download/pdf.do?id=57440",
+"보기": "https://record.assembly.go.kr/assembly/viewer/minutes/xml.do?id=57440&type=summary",
+"번호": "57440",
+"낱말": "미래대응기금",
+"횟수": 1,
+"보냄": true
 }
 ],
 "의안": {
@@ -2672,5 +2698,5 @@
 "https://www.nanet.go.kr/lowcontent/assamblybodo/selectAssamblyBodoDetail.do?searchSeq=201165&searchNoSeq=20261125201165"
 ],
 "본문": "html",
-"마지막성공": "2026-12-01"
+"마지막성공": "2026-12-02"
 }
