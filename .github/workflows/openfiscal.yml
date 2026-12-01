@@ -16,6 +16,8 @@ jobs:
     timeout-minutes: 120
     steps:
       - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.ref_name }}   # 줄 서서 기다린 동안 앞 실행이 올린 것까지 받는다(12-01 굽기 둘이 부딪힘)
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
