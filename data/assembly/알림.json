@@ -606,6 +606,8 @@
 "57454",
 "57455",
 "57456",
+"57457",
+"57458",
 "57462",
 "57469",
 "57470",
@@ -618,6 +620,7 @@
 "57487",
 "57488",
 "57489",
+"57491",
 "57510",
 "57511",
 "57512",
@@ -763,6 +766,7 @@
 "57782",
 "57783",
 "57784",
+"57785",
 "57786",
 "57787",
 "57788",
@@ -779,22 +783,30 @@
 "57802",
 "57803",
 "57804",
+"57805",
 "57807",
 "57808",
 "57809",
 "57812",
+"57814",
+"57830",
 "57831",
+"57832",
 "57833",
+"57834",
 "57836",
 "57837",
+"57838",
 "57840",
 "57842",
+"57843",
 "57846",
 "57849",
 "57850",
 "57851",
 "57852",
-"57855"
+"57855",
+"57865"
 ],
 "찾은것": [
 {
@@ -2658,6 +2670,61 @@
 "낱말": "미래대응기금",
 "횟수": 7,
 "보냄": true
+},
+{
+"갈래": "예결특위",
+"날짜": "2026-12-02",
+"제목": "제22대 제439회 제11차 예산결산특별위원회 (예산결산특별위원회 회의록)",
+"pdf": "https://record.assembly.go.kr/assembly/viewer/minutes/download/pdf.do?id=57865",
+"보기": "https://record.assembly.go.kr/assembly/viewer/minutes/xml.do?id=57865&type=summary",
+"번호": "57865",
+"낱말": "미래대응기금",
+"횟수": 4,
+"보냄": true
+},
+{
+"갈래": "위원회",
+"날짜": "2026-11-25",
+"제목": "제22대 제439회 제9차 재정경제기획위원회 조세소위원회 (2026년 11월 25일)",
+"pdf": "https://record.assembly.go.kr/assembly/viewer/minutes/download/pdf.do?id=57843",
+"보기": "https://record.assembly.go.kr/assembly/viewer/minutes/xml.do?id=57843&type=summary",
+"번호": "57843",
+"낱말": "미래대응기금",
+"횟수": 6,
+"보냄": true
+},
+{
+"갈래": "위원회",
+"날짜": "2026-11-25",
+"제목": "제22대 제439회 제2차 보건복지위원회 법안심사제2소위원회 (2026년 11월 25일)",
+"pdf": "https://record.assembly.go.kr/assembly/viewer/minutes/download/pdf.do?id=57838",
+"보기": "https://record.assembly.go.kr/assembly/viewer/minutes/xml.do?id=57838&type=summary",
+"번호": "57838",
+"낱말": "미래대응기금",
+"횟수": 2,
+"보냄": true
+},
+{
+"갈래": "위원회",
+"날짜": "2026-11-24",
+"제목": "제22대 제439회 제8차 재정경제기획위원회 조세소위원회 (2026년 11월 24일)",
+"pdf": "https://record.assembly.go.kr/assembly/viewer/minutes/download/pdf.do?id=57834",
+"보기": "https://record.assembly.go.kr/assembly/viewer/minutes/xml.do?id=57834&type=summary",
+"번호": "57834",
+"낱말": "미래대응기금",
+"횟수": 3,
+"보냄": true
+},
+{
+"갈래": "위원회",
+"날짜": "2026-11-24",
+"제목": "제22대 제439회 제5차 농림축산식품해양수산위원회 농림축산식품법안심사소위원회 (2026년 11월 24일)",
+"pdf": "https://record.assembly.go.kr/assembly/viewer/minutes/download/pdf.do?id=57830",
+"보기": "https://record.assembly.go.kr/assembly/viewer/minutes/xml.do?id=57830&type=summary",
+"번호": "57830",
+"낱말": "미래대응기금",
+"횟수": 1,
+"보냄": true
 }
 ],
 "의안": {
@@ -2710,5 +2777,5 @@
 "https://www.nanet.go.kr/lowcontent/assamblybodo/selectAssamblyBodoDetail.do?searchSeq=201165&searchNoSeq=20261125201165"
 ],
 "본문": "html",
-"마지막성공": "2026-12-02"
+"마지막성공": "2026-12-03"
 }
