@@ -561,6 +561,7 @@
 "57374",
 "57375",
 "57378",
+"57379",
 "57380",
 "57382",
 "57383",
@@ -583,6 +584,7 @@
 "57414",
 "57419",
 "57420",
+"57421",
 "57422",
 "57425",
 "57426",
@@ -615,11 +617,13 @@
 "57472",
 "57473",
 "57474",
+"57478",
 "57485",
 "57486",
 "57487",
 "57488",
 "57489",
+"57490",
 "57491",
 "57510",
 "57511",
@@ -736,6 +740,7 @@
 "57746",
 "57747",
 "57749",
+"57750",
 "57751",
 "57754",
 "57755",
@@ -777,6 +782,7 @@
 "57793",
 "57794",
 "57795",
+"57797",
 "57798",
 "57799",
 "57800",
@@ -784,11 +790,14 @@
 "57803",
 "57804",
 "57805",
+"57806",
 "57807",
 "57808",
 "57809",
+"57810",
 "57812",
 "57814",
+"57817",
 "57830",
 "57831",
 "57832",
@@ -797,15 +806,21 @@
 "57836",
 "57837",
 "57838",
+"57839",
 "57840",
 "57842",
 "57843",
+"57844",
+"57845",
 "57846",
+"57847",
 "57849",
 "57850",
 "57851",
 "57852",
+"57854",
 "57855",
+"57858",
 "57865"
 ],
 "찾은것": [
@@ -2725,12 +2740,64 @@
 "낱말": "미래대응기금",
 "횟수": 1,
 "보냄": true
+},
+{
+"갈래": "위원회",
+"날짜": "2026-11-30",
+"제목": "제22대 제439회 제10차 재정경제기획위원회 조세소위원회 (2026년 11월 30일)",
+"pdf": "https://record.assembly.go.kr/assembly/viewer/minutes/download/pdf.do?id=57858",
+"보기": "https://record.assembly.go.kr/assembly/viewer/minutes/xml.do?id=57858&type=summary",
+"번호": "57858",
+"낱말": "미래대응기금",
+"횟수": 3,
+"보냄": true
+},
+{
+"갈래": "국정감사",
+"날짜": "2026-10-12",
+"제목": "제22대 제439회 개회식 산업통상자원중소벤처기업위원회 (국정감사 회의록)",
+"pdf": "https://record.assembly.go.kr/assembly/viewer/minutes/download/pdf.do?id=57421",
+"보기": "https://record.assembly.go.kr/assembly/viewer/minutes/xml.do?id=57421&type=summary",
+"번호": "57421",
+"낱말": "미래대응기금",
+"횟수": 1,
+"보냄": true
+},
+{
+"갈래": "의안",
+"날짜": "2026-12-03",
+"번호": "2221052",
+"제목": "[의안] 미래대응기금 설치 및 운용에 관한 법률안 (정부, 재정경제기획위원회) — 발의 2026-09-03 · 위원회 상정 2026-09-28 · 본회의 2026-12-02 (수정가결)",
+"보기": "https://likms.assembly.go.kr/bill/billDetail.do?billId=ARC_V2E6S0W9R0E3Y1T1T0U6R3L1A8N2U0",
+"낱말": "미래대응기금",
+"횟수": 1,
+"보냄": true
+},
+{
+"갈래": "보도자료",
+"날짜": "2026-11-29",
+"번호": "https://www.nanet.go.kr/lowcontent/assamblybodo/selectAssamblyBodoDetail.do?searchSeq=201383&searchNoSeq=20261129201383",
+"제목": "[기후위원회 논평] '2도 선' 무너진 지구, 예결소위는 미래대응기금 기후예산 대폭 편성해야 한다.",
+"보기": "https://www.nanet.go.kr/lowcontent/assamblybodo/selectAssamblyBodoDetail.do?searchSeq=201383&searchNoSeq=20261129201383",
+"낱말": "미래대응기금",
+"횟수": 1,
+"보냄": true
+},
+{
+"갈래": "보도자료",
+"날짜": "2026-11-29",
+"번호": "https://www.nanet.go.kr/lowcontent/assamblybodo/selectAssamblyBodoDetail.do?searchSeq=201390&searchNoSeq=20261129201390",
+"제목": "미래세대 빚잔치에 물가 폭탄까지, 정부·여당의 ‘미래대응기금’ 강행 시도를 즉각 중단하십시오 [국민의힘 최수진 원내수석대변인 논평]",
+"보기": "https://www.nanet.go.kr/lowcontent/assamblybodo/selectAssamblyBodoDetail.do?searchSeq=201390&searchNoSeq=20261129201390",
+"낱말": "미래대응기금",
+"횟수": 1,
+"보냄": true
 }
 ],
 "의안": {
 "ARC_V2E6S0W9R0E3Y1T1T0U6R3L1A8N2U0": {
 "이름": "미래대응기금 설치 및 운용에 관한 법률안",
-"단계": "발의 2026-09-03 · 위원회 상정 2026-09-28 (계류의안)"
+"단계": "발의 2026-09-03 · 위원회 상정 2026-09-28 · 본회의 2026-12-02 (수정가결)"
 },
 "PRC_6DB777722E8E46E5A90A6CCE481B53": {
 "이름": "미래대응기금 설치 및 운용에 관한 법률안",
@@ -2774,8 +2841,10 @@
 "https://www.nanet.go.kr/lowcontent/assamblybodo/selectAssamblyBodoDetail.do?searchSeq=200270&searchNoSeq=20261112200270",
 "https://www.nanet.go.kr/lowcontent/assamblybodo/selectAssamblyBodoDetail.do?searchSeq=200620&searchNoSeq=20261113200620",
 "https://www.nanet.go.kr/lowcontent/assamblybodo/selectAssamblyBodoDetail.do?searchSeq=201057&searchNoSeq=20261105201057",
-"https://www.nanet.go.kr/lowcontent/assamblybodo/selectAssamblyBodoDetail.do?searchSeq=201165&searchNoSeq=20261125201165"
+"https://www.nanet.go.kr/lowcontent/assamblybodo/selectAssamblyBodoDetail.do?searchSeq=201165&searchNoSeq=20261125201165",
+"https://www.nanet.go.kr/lowcontent/assamblybodo/selectAssamblyBodoDetail.do?searchSeq=201383&searchNoSeq=20261129201383",
+"https://www.nanet.go.kr/lowcontent/assamblybodo/selectAssamblyBodoDetail.do?searchSeq=201390&searchNoSeq=20261129201390"
 ],
 "본문": "html",
-"마지막성공": "2026-12-03"
+"마지막성공": "2026-12-04"
 }
