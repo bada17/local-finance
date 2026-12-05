@@ -626,6 +626,7 @@
 "57489",
 "57490",
 "57491",
+"57501",
 "57510",
 "57511",
 "57512",
@@ -741,9 +742,11 @@
 "57745",
 "57746",
 "57747",
+"57748",
 "57749",
 "57750",
 "57751",
+"57753",
 "57754",
 "57755",
 "57756",
@@ -758,6 +761,7 @@
 "57765",
 "57766",
 "57767",
+"57768",
 "57769",
 "57771",
 "57772",
@@ -798,8 +802,12 @@
 "57809",
 "57810",
 "57812",
+"57813",
 "57814",
+"57815",
+"57816",
 "57817",
+"57823",
 "57830",
 "57831",
 "57832",
@@ -810,6 +818,7 @@
 "57838",
 "57839",
 "57840",
+"57841",
 "57842",
 "57843",
 "57844",
@@ -822,8 +831,11 @@
 "57852",
 "57854",
 "57855",
+"57857",
 "57858",
-"57865"
+"57861",
+"57865",
+"57866"
 ],
 "찾은것": [
 {
@@ -2794,6 +2806,49 @@
 "낱말": "미래대응기금",
 "횟수": 1,
 "보냄": true
+},
+{
+"갈래": "본회의",
+"날짜": "2026-12-02",
+"제목": "제22대 제439회 제14차 국회본회의 (2026년 12월 02일)",
+"pdf": "https://record.assembly.go.kr/assembly/viewer/minutes/download/pdf.do?id=57823",
+"보기": "https://record.assembly.go.kr/assembly/viewer/minutes/xml.do?id=57823&type=summary",
+"번호": "57823",
+"낱말": "미래대응기금",
+"횟수": 84,
+"보냄": false
+},
+{
+"갈래": "위원회",
+"날짜": "2026-11-27",
+"제목": "제22대 제439회 제15차 법제사법위원회 (2026년 11월 27일)",
+"pdf": "https://record.assembly.go.kr/assembly/viewer/minutes/download/pdf.do?id=57857",
+"보기": "https://record.assembly.go.kr/assembly/viewer/minutes/xml.do?id=57857&type=summary",
+"번호": "57857",
+"낱말": "미래대응기금",
+"횟수": 8,
+"보냄": false
+},
+{
+"갈래": "위원회",
+"날짜": "2026-11-16",
+"제목": "제22대 제439회 제1차 성평등가족위원회 예산결산심사소위원회 (2026년 11월 16일)",
+"pdf": "https://record.assembly.go.kr/assembly/viewer/minutes/download/pdf.do?id=57748",
+"보기": "https://record.assembly.go.kr/assembly/viewer/minutes/xml.do?id=57748&type=summary",
+"번호": "57748",
+"낱말": "미래대응기금",
+"횟수": 81,
+"보냄": false
+},
+{
+"갈래": "보도자료",
+"날짜": "2026-11-29",
+"번호": "https://www.nanet.go.kr/lowcontent/assamblybodo/selectAssamblyBodoDetail.do?searchSeq=201365&searchNoSeq=20261129201365",
+"제목": "[전은수 원내대변인] 국민의힘의 미래대응기금 ’전액 삭감‘ 주장은 사실을 외면한 정치공세입니다",
+"보기": "https://www.nanet.go.kr/lowcontent/assamblybodo/selectAssamblyBodoDetail.do?searchSeq=201365&searchNoSeq=20261129201365",
+"낱말": "미래대응기금",
+"횟수": 1,
+"보냄": false
 }
 ],
 "의안": {
@@ -2844,9 +2899,10 @@
 "https://www.nanet.go.kr/lowcontent/assamblybodo/selectAssamblyBodoDetail.do?searchSeq=200620&searchNoSeq=20261113200620",
 "https://www.nanet.go.kr/lowcontent/assamblybodo/selectAssamblyBodoDetail.do?searchSeq=201057&searchNoSeq=20261105201057",
 "https://www.nanet.go.kr/lowcontent/assamblybodo/selectAssamblyBodoDetail.do?searchSeq=201165&searchNoSeq=20261125201165",
+"https://www.nanet.go.kr/lowcontent/assamblybodo/selectAssamblyBodoDetail.do?searchSeq=201365&searchNoSeq=20261129201365",
 "https://www.nanet.go.kr/lowcontent/assamblybodo/selectAssamblyBodoDetail.do?searchSeq=201383&searchNoSeq=20261129201383",
 "https://www.nanet.go.kr/lowcontent/assamblybodo/selectAssamblyBodoDetail.do?searchSeq=201390&searchNoSeq=20261129201390"
 ],
 "본문": "html",
-"마지막성공": "2026-12-04"
+"마지막성공": "2026-12-05"
 }
