@@ -551,6 +551,7 @@
 "57355",
 "57356",
 "57357",
+"57358",
 "57359",
 "57360",
 "57361",
@@ -585,6 +586,7 @@
 "57392",
 "57393",
 "57395",
+"57397",
 "57398",
 "57399",
 "57400",
@@ -597,6 +599,7 @@
 "57414",
 "57415",
 "57416",
+"57418",
 "57419",
 "57420",
 "57421",
@@ -637,6 +640,9 @@
 "57462",
 "57463",
 "57464",
+"57465",
+"57466",
+"57467",
 "57469",
 "57470",
 "57471",
@@ -651,6 +657,7 @@
 "57480",
 "57481",
 "57482",
+"57484",
 "57485",
 "57486",
 "57487",
@@ -660,6 +667,7 @@
 "57491",
 "57492",
 "57493",
+"57496",
 "57500",
 "57501",
 "57502",
@@ -733,6 +741,7 @@
 "57672",
 "57673",
 "57674",
+"57675",
 "57676",
 "57678",
 "57679",
@@ -928,7 +937,12 @@
 "57892",
 "57910",
 "57931",
-"57933"
+"57932",
+"57933",
+"57950",
+"57952",
+"57954",
+"57955"
 ],
 "찾은것": [
 {
@@ -3118,6 +3132,83 @@
 "낱말": "미래대응기금",
 "횟수": 1,
 "보냄": true
+},
+{
+"갈래": "본회의",
+"날짜": "2026-12-22",
+"제목": "제22대 제440회 제2차 국회본회의 (2026년 12월 22일)",
+"pdf": "https://record.assembly.go.kr/assembly/viewer/minutes/download/pdf.do?id=57955",
+"보기": "https://record.assembly.go.kr/assembly/viewer/minutes/xml.do?id=57955&type=summary",
+"번호": "57955",
+"낱말": "미래대응기금",
+"횟수": 3,
+"보냄": false
+},
+{
+"갈래": "국정감사",
+"날짜": "2026-10-22",
+"제목": "제22대 제439회 개회식 행정안전위원회 (국정감사 회의록)",
+"pdf": "https://record.assembly.go.kr/assembly/viewer/minutes/download/pdf.do?id=57467",
+"보기": "https://record.assembly.go.kr/assembly/viewer/minutes/xml.do?id=57467&type=summary",
+"번호": "57467",
+"낱말": "미래대응기금",
+"횟수": 14,
+"보냄": false
+},
+{
+"갈래": "국정감사",
+"날짜": "2026-10-22",
+"제목": "제22대 제439회 개회식 행정안전위원회 (국정감사 회의록)",
+"pdf": "https://record.assembly.go.kr/assembly/viewer/minutes/download/pdf.do?id=57465",
+"보기": "https://record.assembly.go.kr/assembly/viewer/minutes/xml.do?id=57465&type=summary",
+"번호": "57465",
+"낱말": "미래대응기금",
+"횟수": 11,
+"보냄": false
+},
+{
+"갈래": "국정감사",
+"날짜": "2026-10-22",
+"제목": "제22대 제439회 개회식 보건복지위원회 (국정감사 회의록)",
+"pdf": "https://record.assembly.go.kr/assembly/viewer/minutes/download/pdf.do?id=57418",
+"보기": "https://record.assembly.go.kr/assembly/viewer/minutes/xml.do?id=57418&type=summary",
+"번호": "57418",
+"낱말": "미래대응기금",
+"횟수": 2,
+"보냄": false
+},
+{
+"갈래": "국정감사",
+"날짜": "2026-10-20",
+"제목": "제22대 제439회 개회식 재정경제기획위원회 (국정감사 회의록)",
+"pdf": "https://record.assembly.go.kr/assembly/viewer/minutes/download/pdf.do?id=57397",
+"보기": "https://record.assembly.go.kr/assembly/viewer/minutes/xml.do?id=57397&type=summary",
+"번호": "57397",
+"낱말": "미래대응기금",
+"횟수": 5,
+"보냄": false
+},
+{
+"갈래": "국정감사",
+"날짜": "2026-10-19",
+"제목": "제22대 제439회 개회식 기후에너지환경노동위원회 (국정감사 회의록)",
+"pdf": "https://record.assembly.go.kr/assembly/viewer/minutes/download/pdf.do?id=57358",
+"보기": "https://record.assembly.go.kr/assembly/viewer/minutes/xml.do?id=57358&type=summary",
+"번호": "57358",
+"낱말": "미래대응기금",
+"횟수": 10,
+"보냄": false
+},
+{
+"갈래": "국정감사",
+"날짜": "2026-10-12",
+"제목": "제22대 제439회 개회식 법제사법위원회 (국정감사 회의록)",
+"pdf": "https://record.assembly.go.kr/assembly/viewer/minutes/download/pdf.do?id=57496",
+"보기": "https://record.assembly.go.kr/assembly/viewer/minutes/xml.do?id=57496&type=summary",
+"번호": "57496",
+"낱말": "미래대응기금",
+"횟수": 1,
+"보냄": false
 }
 ],
 "의안": {
@@ -3173,5 +3264,5 @@
 "https://www.nanet.go.kr/lowcontent/assamblybodo/selectAssamblyBodoDetail.do?searchSeq=201390&searchNoSeq=20261129201390"
 ],
 "본문": "html",
-"마지막성공": "2026-12-22"
+"마지막성공": "2026-12-25"
 }
